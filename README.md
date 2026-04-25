@@ -1,0 +1,2 @@
+# AI-Powered-Personalized-Learning-Assistant-for-Engineering-Students
+This project presents an intelligent AI agent-based system designed to help engineering students identify their knowledge gaps and improve their learning efficiency through personalized guidance. Many students struggle to understand their weak areas across multiple subjects such as programming, databases, and core engineering concepts. 
